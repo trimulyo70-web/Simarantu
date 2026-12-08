@@ -1,0 +1,6 @@
+{
+  "name": "SIMARANTU - SMA Ma'arif NU 1 Ajibarang",
+  "description": "Sistem Informasi Manajemen Sekolah Terintegrasi SMA Ma'arif NU 1 Ajibarang untuk Kurikulum, Kesiswaan, Sarana Prasarana, Kehumasan, Tata Usaha, dan Portal Akademik.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
